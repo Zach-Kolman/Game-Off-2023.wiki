@@ -3,7 +3,7 @@
 ![image](https://github.com/Zach-Kolman/Game-Off-2023/assets/18409556/5bf04ffb-48a2-4bdb-a992-6f1b6702b6a4)
 
 2. Fill out the corresponding fields in the game object's "Basic Pickup" component
-> Item Type => Which scriptable object item this pickup represents
+Item Type => Which scriptable object item this pickup represents
 Item Mesh => The game object with the mesh representing the item
 Interact Button => The game object for the interact icon. This is set by default
 Outline Script => The outline script attached to the Item Mesh game object

@@ -15,3 +15,5 @@
 
 4. The item setup is complete.
 
+# For the First Person Character
+* Same as for the First Person version, but the Item Layer Mask is used for raycasting to the item. Test Ball is just a sphere to debug mouse position in the scene.

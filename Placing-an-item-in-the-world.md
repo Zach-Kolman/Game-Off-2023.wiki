@@ -11,6 +11,7 @@
 <img width="213" alt="image" src="https://github.com/Zach-Kolman/Game-Off-2023/assets/18409556/c9f6f9bd-f10a-41b6-bdb3-e58516d69801">
 
 3. Place the Interact icon game object at a spot you'd like it to appear on the game object.
+<img width="422" alt="image" src="https://github.com/Zach-Kolman/Game-Off-2023/assets/18409556/2cb8cd54-2a5a-491a-87f7-ce73e5af0e88">
 
 4. The item setup is complete.
 

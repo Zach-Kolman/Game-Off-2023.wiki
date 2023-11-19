@@ -12,3 +12,9 @@
 3. The environment Interaction is now set up and ready to be used.
 
 # For the Point n Click Controller
+1. Same as the setup for the First Person version, with a couple changes
+* Usable Layer Mask is the layer the item to pickup is on
+* Outline Script is a List of game objects with an Outline script meant to be toggled by the cursor\
+* Agent is the navmesh agent attached to the Point n Click Character
+
+2. The setup is now complete.
